@@ -26,19 +26,3 @@ No JavaScript is required or used.
 1. Download and extract the project ZIP.
 2. Keep `index.html` and `style.css` in the same folder.
 3. Open `index.html` in a browser.
-
-## Customise before submission
-- Replace `hello@example.com` with your preferred contact email.
-- Replace or update the social profile links in the footer.
-- You may rename the demo brand or change its content to suit your own concept.
-- Test the page at desktop and mobile widths and capture screenshots.
-
-## Suggested screenshots
-1. Desktop view showing navigation and hero section.
-2. Desktop view showing Features and About sections.
-3. Mobile view showing the responsive navigation and stacked content.
-
-## Internship submission
-Suggested repository folder: `WebDev-L1-LandingPage`
-
-Include this folder in your public GitHub repository named `OIBSIP`. Add your screenshots and demonstration video/link according to the official internship submission instructions.
