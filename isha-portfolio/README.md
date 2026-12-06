@@ -24,12 +24,6 @@ For the best local development experience, use the VS Code Live Server extension
 4. Choose branch `main` and folder `/ (root)`, then save.
 5. Wait for the deployment to finish and open the URL shown in Pages settings.
 
-## Personalize before publishing
-- Replace the LinkedIn URL in `index.html` with your actual LinkedIn profile URL.
-- Replace `replace-with-your-email@example.com` with your email address.
-- Update the e-commerce concept project with your actual project and repository links when available.
-- Confirm that all live demo links work before sharing the portfolio.
-
 ## Author
 Isha Kadian  
 GitHub: https://github.com/ishakadian021-ux
